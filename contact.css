@@ -1,0 +1,225 @@
+body{
+      background-color: black;
+      color: white;      
+      font-family: "Poppins", sans-serif;                  
+}
+
+
+header{
+  text-align: center;
+  margin-top: 30px;
+  color: white;
+}
+
+
+header h1{
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: orange;
+  margin-bottom: 5px;
+}
+
+
+header p{
+  font-size: 16px;
+  letter-spacing: 2px;
+  font-weight: 500;
+  color: white;
+}
+
+
+
+section{
+  position: relative;
+  margin-top: 25px;
+}
+
+.imgcontainer img{
+  width: 100%;
+  display: block;
+}
+
+
+
+.contactrelated{
+  position: absolute;
+  right: 40px;         
+  bottom: 40px;        
+
+  background: rgba(0,0,0,0.7);
+  padding: 25px 30px;
+  border-radius: 15px;
+  width: 340px;
+  color: white;
+
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+
+.contactrelated > p{
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: orange;
+  letter-spacing: 1px;
+}
+
+
+
+form{
+  display: flex;
+  flex-direction: column;
+}
+
+label{
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+input,
+textarea{
+  margin-top: 4px;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+
+button{
+  margin-top: 12px;
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  background: orange;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+footer{
+  background: #0f0f0f;
+  margin-top: 60px;
+  color: white;
+}
+
+.footercontainer{
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+
+.footercontainer > p:first-child{
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  color: orange;
+}
+
+
+
+.socialcontainer{
+  margin: 10px 0 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+
+.socialcontainer a{
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: 0.3s;
+}
+
+
+.socialcontainer a:hover{
+  color: orange;
+  transform: translateY(-2px);
+}
+
+
+.footercontainer > p:last-child{
+  font-size: 13px;
+  opacity: 0.8;
+  margin-top: 8px;
+}
+
+
+/* mobile  */
+
+
+@media (max-width: 768px) {
+
+  
+  header h1 {
+    font-size: 28px;
+  }
+
+  header p {
+    font-size: 13px;
+    letter-spacing: 1px;
+  }
+
+  
+  section {
+    margin-top: 15px;
+  }
+
+  .contactrelated {
+    position: static;        
+    width: 90%;
+    margin: 20px auto 0 auto;
+    padding: 20px;
+    border-radius: 12px;
+  }
+
+  .contactrelated > p {
+    font-size: 18px;
+  }
+
+  
+  label {
+    font-size: 13px;
+  }
+
+  input,
+  textarea {
+    font-size: 14px;
+    padding: 7px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  
+  .footercontainer > p:first-child {
+    font-size: 22px;
+  }
+
+  .socialcontainer {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .socialcontainer a {
+    justify-content: center;
+    font-size: 14px;
+  }
+
+  .footercontainer > p:last-child {
+    font-size: 12px;
+  }
+}

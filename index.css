@@ -1,0 +1,116 @@
+body{
+        background-image: url('image\ 1.png'); 
+        background-repeat: no-repeat;  
+        background-size: cover;  
+        font-family: "Poppins", sans-serif;
+}
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  color: white;
+}
+
+nav h2{
+  font-size: 28px;
+}
+
+nav .ul{
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav .ul li a{
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+
+nav .ul li a:hover{
+  color: orange;
+}
+
+
+section{
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  gap: 10px;
+}
+
+section h1{
+  font-size: 45px;
+}
+
+section p{
+  font-size: 20px;
+}
+
+section button{
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: orange;
+  color: white;
+}
+button:hover{
+       cursor: pointer;                       
+}
+
+
+
+/* mobile  */
+
+@media (max-width: 768px) {
+
+  body{
+    background-image: auto;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+    text-align: center;
+  }
+
+  nav h2 {
+    font-size: 22px;
+  }
+
+  nav .ul {
+    flex-direction: column;
+    gap: 15px;
+    padding: 0;
+  }
+
+  nav .ul li a {
+    font-size: 16px;
+  }
+
+  section {
+    height: auto;
+    padding: 60px 20px;
+  }
+
+  section h1 {
+    font-size: 28px;
+  }
+
+  section p {
+    font-size: 16px;
+  }
+
+  section button {
+    font-size: 14px;
+    padding: 10px 18px;
+  }
+}
